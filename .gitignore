@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+release/
+installer_output/
+*.exe
+
+# Private configuration
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+credentials.json
+token.json
+
+# Personal data
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local resources
+/mycalculator/
+*.gguf
+*.onnx
+
+# Temporary files
+temp/
+tmp/
+pip_cache/
+*.log
+*.bak
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# System files
+Thumbs.db
+.DS_Store
